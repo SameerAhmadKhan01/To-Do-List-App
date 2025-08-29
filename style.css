@@ -1,0 +1,71 @@
+body {
+  background: #f4f4f4;
+  font-family: "Bungee", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  background-color: #333;
+}
+
+.todo-container {
+  background: #fff;
+  width: 320px;
+  margin: 40px auto;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(113, 164, 180, 0.07);
+  transition-property: all;
+  transition-duration: 2s;
+}
+
+.todo-container:hover {
+  width: 500px;
+  background-color: rgb(83, 142, 122);
+  color: black;
+  padding: 200px;
+  font-size: 30px;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+}
+
+#task-input {
+  width: 70%;
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+}
+
+#add-btn {
+  padding: 8px 14px;
+  margin-left: 8px;
+  background: #49a6e9;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#add-btn:hover {
+  background: #3178a8;
+}
+
+#todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 0 0;
+}
+
+#todo-list li {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#todo-list li.completed {
+  text-decoration: line-through;
+  color: #aaa;
+  background: #e6e6e6;
+}
